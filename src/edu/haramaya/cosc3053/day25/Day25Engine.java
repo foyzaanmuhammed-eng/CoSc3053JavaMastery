@@ -7,6 +7,8 @@ import javafx.scene.control.Label;
 import javafx.stage.Stage;
 
 public class Day25Engine {
+    public static final String WELCOME_MESSAGE =
+            "Welcome to JavaFX - Day 25!";
 
     public static void main(String[] args) {
 
@@ -25,11 +27,8 @@ public class Day25Engine {
 
         @Override
         public void start(Stage stage) {
-
+            Label message = new Label(WELCOME_MESSAGE);
             // Create GUI components
-            Label message = new Label(
-                    "Welcome to JavaFX - Day 25!"
-            );
 
             // Create a scene
             Scene scene = new Scene(message, 400, 250);
